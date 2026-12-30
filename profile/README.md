@@ -14,22 +14,14 @@
   managed end to end for guests and property owners.
 </p>
 
-<p align="center">
-  <a href="https://heavencrest.ae/"><img src="https://img.shields.io/badge/Website-heavencrest.ae-1b7a80?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://api.whatsapp.com/send?phone=971502425602&text=Hi"><img src="https://img.shields.io/badge/WhatsApp-Chat%20with%20us-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-  <a href="mailto:reservation@heavencrest.ae"><img src="https://img.shields.io/badge/Email-reservation%40heavencrest.ae-f5a623?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
-</p>
+<br>
 
----
-
-<table>
-  <tr>
-    <td align="center" width="25%"><h2>122</h2>luxury properties<br>in Downtown Dubai</td>
-    <td align="center" width="25%"><h2>9.0+</h2>guest rating on<br>Booking.com &amp; Airbnb</td>
-    <td align="center" width="25%"><h2>24/7</h2>customer care</td>
-    <td align="center" width="25%"><h2>2023</h2>founded in<br>Dubai, UAE</td>
-  </tr>
-</table>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/stats-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/stats-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+  <img src="./assets/stats.svg" alt="122 luxury properties in Downtown Dubai · 9.0+ guest rating on Booking.com and Airbnb · 24/7 customer care · Founded 2023 in Dubai, UAE" width="100%">
+</picture>
 
 ## About us
 
@@ -73,20 +65,6 @@ Our homes are in Dubai's most popular communities:
 **Downtown Dubai** · **Business Bay** · **Dubai Marina** · **Jumeirah Lake Towers** · **Dubai Creek Harbour** · **Meydan City**
 
 Featured Downtown buildings: Address Residences Opera, Vida Residences Dubai Mall, Forte Tower and Dunya Tower, steps from The Dubai Mall and the Dubai Fountain.
-
-## On GitHub
-
-This organisation hosts the in-house software behind our day-to-day operations: guest stays, security deposits, utilities and accounting.
-
-## Contact
-
-| Channel | Details |
-| --- | --- |
-| 🌐 Website | [heavencrest.ae](https://heavencrest.ae/) |
-| ✉️ Reservations | [reservation@heavencrest.ae](mailto:reservation@heavencrest.ae) |
-| ☎️ Customer care | [+971 4 421 7517](tel:+97144217517) |
-| 💬 WhatsApp | [Chat with us](https://api.whatsapp.com/send?phone=971502425602&text=Hi) |
-| 📍 Office | Suite 214, Al Othman Building, Al Marrar 15, Dubai, UAE |
 
 <p align="center">
   <sub>© Heaven Crest Vacation Homes Rental L.L.C · Dubai, United Arab Emirates</sub>
